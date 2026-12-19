@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://alertadata.com/favicon.svg" height="14"/> [Alertadata](https://github.com/alertadata/alertadata-mcp) - Remote MCP server (Streamable HTTP, https://alertadata.com/mcp) with fresh job postings taken from employer career pages, public tenders and contract awards from official procurement portals, and official economic calendar, central bank and FX reference rates. Free samples need no token; full runs use your own Apify token.
 
 <br />
 
